@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#681f34">
+  <meta name="description" content="প্রথম ছবি বিনিময় থেকে আজকের সংসার। সাকিব ও ইমার স্মৃতির অ্যালবাম।">
+  <title>ছবিতে ফিরে দেখা | আমাদের গল্প</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="opening.css">
+  <link rel="preload" as="image" href="assets/first-meet-1.jpg">
+  <link rel="preload" as="image" href="assets/garden-wedding-portrait.webp">
+  <link rel="preload" as="image" href="assets/together-waterbike.jpg">
+  <script src="photo-grades.js" defer></script>
+  <script src="photo-grade.js" defer></script>
+  <script src="opening.js?v=2" defer></script>
+  <script src="photos.js?v=5" defer></script>
+  <script src="drive-photos.js" defer></script>
+  <script src="photo-display.js" defer></script>
+  <script src="album.js?v=2" defer></script>
+  <script src="videos.js?v=2" defer></script>
+</head>
+<body id="top" class="album-page" data-opening="album">
+  <a class="skip" href="#album">অ্যালবামে যান</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="./"><span aria-hidden="true">❋</span> আমাদের গল্প</a>
+      <nav aria-label="প্রধান মেনু">
+        <a href="./#story">গল্প</a>
+        <a href="keepsake.html">স্মারক</a>
+        <a href="album.html" aria-current="page" data-replay-opening>ছবিতে ফিরে দেখা</a>
+        <a href="./#letter">চিঠি</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="album" class="album" aria-labelledby="album-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="kicker" lang="en">THE MEMORY ALBUM</p>
+          <h1 id="album-title">ছবিতে ফিরে দেখা</h1>
+        </header>
+        <nav class="album-media" aria-label="অ্যালবামের মাধ্যম">
+          <a href="album.html" id="photo-mode" aria-current="page">ছবি</a>
+          <a href="album.html?media=video" id="video-mode">ভিডিও</a>
+        </nav>
+        <div id="photo-panel">
+          <div class="filters" role="group" aria-label="ছবির অধ্যায়" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">সব ছবি</button>
+            <button type="button" data-filter="sylhet" aria-pressed="false">সিলেট ভ্রমণ</button>
+            <button type="button" data-filter="photo-exchange" lang="en" aria-pressed="false">First Photo Exchange</button>
+            <button type="button" data-filter="first-meet" aria-pressed="false">প্রথম দেখা</button>
+            <button type="button" data-filter="engagement" aria-pressed="false">এনগেজমেন্ট</button>
+            <button type="button" data-filter="kabin" aria-pressed="false">কাবিন</button>
+            <button type="button" data-filter="wedding-prep" aria-pressed="false">বউ উঠানোর প্রস্তুতি</button>
+            <button type="button" data-filter="wedding" aria-pressed="false">বিয়ে</button>
+            <button type="button" data-filter="farewell" aria-pressed="false">বউ বিদায়</button>
+            <button type="button" data-filter="welcome" aria-pressed="false">বউ বরণ</button>
+            <button type="button" data-filter="birthday" aria-pressed="false">জন্মদিন</button>
+            <button type="button" data-filter="boubhat" aria-pressed="false">বউভাত</button>
+            <button type="button" data-filter="coast" aria-pressed="false">কক্সবাজার</button>
+            <button type="button" data-filter="everyday" aria-pressed="false">এখনকার আমরা</button>
+          </div>
+          <header class="album-chapter-intro" id="sylhet-chapter" hidden>
+            <h2>সিলেট ভ্রমণ</h2>
+            <p>সাকিবের স্টাডি ট্যুর · সাদা পাথর ও চা-বাগান</p>
+          </header>
+          <div class="gallery" id="gallery"></div>
+          <div class="album-pagination" hidden>
+            <p id="album-count" aria-live="polite"></p>
+            <button type="button" id="more-photos">আরও ছবি দেখুন</button>
+          </div>
+        </div>
+        <section id="video-panel" aria-labelledby="video-title" hidden>
+          <h2 id="video-title">আমাদের ভিডিও</h2>
+          <h3 id="documentaries" class="video-group-title">ভ্রমণের ডকুমেন্টারি</h3>
+          <div id="documentary-list" class="video-list"></div>
+          <h3 id="wedding-films" class="video-group-title">বিয়ের ফটো-ভিডিও</h3>
+          <div id="film-list" class="video-list"></div>
+          <h3 class="video-group-title">বিয়ের দিনের ভিডিও</h3>
+          <div id="video-list" class="video-list"></div>
+        </section>
+        <p class="album-source">
+          <a href="https://drive.google.com/drive/folders/1VDtA0lUSroV_i4gDMT3tVOGUnZ2Yk820?usp=drive_link" target="_blank" rel="noopener">ড্রাইভে বিয়ের অ্যালবাম</a>
+          <a href="https://drive.google.com/drive/folders/1nL9P75lpuc4Hh7isLUzA6ExVV3nrx0fz?usp=sharing" target="_blank" rel="noopener">ড্রাইভে এখনকার অ্যালবাম</a>
+        </p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell"><span>❋ &nbsp; আমাদের গল্প</span><a href="#top">শুরুতে ফিরুন</a></div></footer>
+  <dialog id="lightbox" aria-label="বড় করে ছবি দেখুন">
+    <div class="lightbox-inner">
+      <form method="dialog"><button class="close" aria-label="ছবি বন্ধ করুন" autofocus>×</button></form>
+      <img id="lightbox-photo" alt="">
+      <p id="photo-error" hidden>ছবির প্রিভিউ খোলা যায়নি। ড্রাইভে মূল ছবিটি দেখতে পারবেন।</p>
+      <div class="lightbox-controls"><button type="button" id="previous">আগের ছবি</button><span id="photo-count" aria-live="polite"></span><button type="button" id="next">পরের ছবি</button></div>
+      <a id="original-photo" class="original-photo-link" target="_blank" rel="noopener" hidden>ড্রাইভে মূল ছবি</a>
+    </div>
+  </dialog>
+  <dialog id="video-player" aria-labelledby="video-player-title">
+    <div class="video-player-inner">
+      <header class="video-player-header">
+        <h2 id="video-player-title"></h2>
+        <form method="dialog"><button class="video-close" aria-label="ভিডিও বন্ধ করুন" autofocus>×</button></form>
+      </header>
+      <div id="video-preview"></div>
+      <p id="video-load-error" role="status" hidden>প্রিভিউ চালু হয়নি। নিচের লিংক থেকে ভিডিওটি ডাউনলোড করে দেখুন।</p>
+      <div class="video-actions">
+        <button type="button" id="video-fullscreen" hidden>পূর্ণ পর্দা</button>
+        <a id="video-original" target="_blank" rel="noopener">ভিডিওটি Google Drive-এ খুলুন</a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
