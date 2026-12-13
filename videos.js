@@ -1,5 +1,5 @@
-function localFilm(title, file) {
-  return { title, file, src: `assets/films/${file}.mp4`, poster: `assets/films/${file}.jpg` };
+function localFilm(title, file, { poster = `assets/films/${file}.jpg`, posterPortrait = false } = {}) {
+  return { title, file, src: `assets/films/${file}.mp4`, poster, posterPortrait };
 }
 
 const documentaries = [
@@ -8,13 +8,13 @@ const documentaries = [
 const weddingFilms = [
   {
     title: 'আমাদের বিয়ের দিন · ৮:৫১',
-    poster: 'assets/films/full-wedding-day.jpg',
+    poster: 'assets/wedding-stage-family.webp',
     stream: 'assets/films/full-wedding-day/index.m3u8',
     anchor: 'full-wedding-day',
   },
-  localFilm('আমাদের বিয়ের গল্প · সম্পূর্ণ ওভারভিউ', 'wedding-complete-overview'),
+  localFilm('আমাদের বিয়ের গল্প · সম্পূর্ণ ওভারভিউ', 'wedding-complete-overview', { poster: 'assets/wedding-stage-family.webp' }),
   localFilm('আংটি ও কাবিন', 'rings-and-promises'),
-  localFilm('বরযাত্রা ও বিয়ে', 'the-wedding-day'),
+  localFilm('বরযাত্রা ও বিয়ে', 'the-wedding-day', { poster: 'assets/wedding-stage-couple.webp', posterPortrait: true }),
   localFilm('বিদায়, বরণ ও বউভাত', 'farewell-and-homecoming'),
 ];
 
@@ -125,7 +125,7 @@ if (videoMode) {
   function videoCard(clip) {
     const button = document.createElement('button');
     button.className = 'video-card';
-    if (clip.portrait) button.classList.add('video-card-portrait');
+    if (clip.portrait || clip.posterPortrait) button.classList.add('video-card-portrait');
     button.type = 'button';
     if (clip.anchor) button.id = clip.anchor;
     const poster = document.createElement('span');

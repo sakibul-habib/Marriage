@@ -2,7 +2,6 @@ const photos = window.albumPhotos ?? [];
 const storyLink = document.querySelector('#open-story');
 const artwork = document.querySelector('.hero-art');
 const largeStoryFeatures = new Set([
-  'wedding-prep-prayer.jpg', 'wedding-stage-family.jpg',
   'farewell-embrace.jpg', 'boubhat-family-canopy.jpg',
 ]);
 

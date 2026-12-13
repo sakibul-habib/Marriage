@@ -195,7 +195,7 @@ window.albumPhotos = [
     "crop": "51% 31%"
   },
   {
-    "src": "assets/wedding-prep-prayer.jpg",
+    "src": "assets/wedding-prep-prayer.webp",
     "category": "wedding-prep",
     "alt": "বাড়ি থেকে বের হওয়ার আগে বরের পাশে দোয়ার মুহূর্ত",
     "wide": true,
@@ -230,7 +230,7 @@ window.albumPhotos = [
     "crop": "50% 45%"
   },
   {
-    "src": "assets/wedding-stage-family.jpg",
+    "src": "assets/wedding-stage-family.webp",
     "category": "wedding",
     "alt": "ফুলের মঞ্চে সাকিব, ইমা ও আপনজনেরা",
     "wide": true,
@@ -238,7 +238,7 @@ window.albumPhotos = [
     "crop": "50% 50%"
   },
   {
-    "src": "assets/wedding-stage-couple.jpg",
+    "src": "assets/wedding-stage-couple.webp",
     "category": "wedding",
     "alt": "বিয়ের মঞ্চে সাকিব ও ইমা",
     "crop": "50% 46%"
@@ -250,14 +250,14 @@ window.albumPhotos = [
     "crop": "50% 49%"
   },
   {
-    "src": "assets/wedding-stage-guests.jpg",
+    "src": "assets/wedding-stage-guests.webp",
     "category": "wedding",
     "alt": "মঞ্চে আপনজনদের সঙ্গে বিয়ের ছবি",
     "wide": true,
     "crop": "50% 50%"
   },
   {
-    "src": "assets/wedding-stage-wide.jpg",
+    "src": "assets/wedding-stage-wide.webp",
     "category": "wedding",
     "alt": "বিয়ের মঞ্চের পুরো ফ্রেমে পরিবারের সবাই",
     "wide": true,

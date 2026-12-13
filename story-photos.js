@@ -26,14 +26,9 @@ const storyPhotoCorrections = {
 
   // Groom's procession and wedding stage
   'wedding-prep-groom-ready.jpg': [.277, .530, .992, .96, .985, 1.003, 1.049, .042],
-  'wedding-prep-prayer.jpg':      [.324, .565, .998, .89, .971, 1.012, 1.071, .041],
   'wedding-prep-leaving-home.jpg':[.294, .548, .976, .96, 1.005, 1.008, 1.011, .047],
   'wedding-prep-bridal-car.jpg':  [.269, .521, .991, 1.02, 1.014, 1.004, .988, .047],
   'wedding-prep-inside-car.jpg':  [.315, .552, .969, .98, 1.007, 1.005, 1.014, .044],
-  'wedding-stage-family.jpg':     [.286, .537, .989, .95, 1.002, 1.014, 1.008, .047],
-  'wedding-stage-couple.jpg':     [.283, .533, .984, .96, 1.000, 1.012, 1.014, .047],
-  'wedding-stage-guests.jpg':     [.298, .554, .994, .96, 1.003, 1.012, 1.008, .045],
-  'wedding-stage-wide.jpg':       [.305, .549, .982, .98, 1.004, 1.010, 1.012, .046],
 
   // Farewell and welcome
   'farewell-embrace.jpg':         [.327, .563, .995, .96, .996, 1.007, 1.031, .040],
