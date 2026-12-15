@@ -818,4 +818,12 @@ window.albumPhotos = [
   {"src": "assets/chandpur/monument-couple.webp", "alt": "রঙিন স্মৃতিস্তম্ভের সামনে সাকিব ও ইমা", "wide": true, "category": "chandpur"},
   {"src": "assets/chandpur/monument-portrait.webp", "alt": "স্মৃতিস্তম্ভের সামনে ইমার পোর্ট্রেট", "category": "chandpur"},
   {"src": "assets/chandpur/ilish-lunch.webp", "alt": "চাঁদপুরে ইলিশ আর ভাতের খাবার খাচ্ছেন ইমা", "category": "chandpur"},
+  {"src": "assets/village-day/yard-selfie.webp", "category": "village-day", "alt": "গ্রামের উঠোনে খড়ের গাদার পাশে সাকিব ও ইমা", "wide": true, "feature": true, "crop": "50% 36%"},
+  {"src": "assets/village-day/standing-at-door.webp", "category": "village-day", "alt": "গ্রামের বাড়ির লাল দরজার সামনে সাকিব ও ইমা"},
+  {"src": "assets/village-day/garden-elders.webp", "category": "village-day", "alt": "বাড়ির বাগানে পাশাপাশি পরিবারের দুজন"},
+  {"src": "assets/village-day/garden-women.webp", "category": "village-day", "alt": "সবুজ বাগানে আপনজনের সঙ্গে ইমা", "wide": true},
+  {"src": "assets/village-day/garden-three-generations.webp", "category": "village-day", "alt": "বাড়ির বাগানে পরিবারের তিনজন", "wide": true},
+  {"src": "assets/village-day/garden-trio.webp", "category": "village-day", "alt": "গাছের ফাঁকে আপনজনের সঙ্গে সাকিব ও ইমা"},
+  {"src": "assets/village-day/red-door-portrait.webp", "category": "village-day", "alt": "লাল দরজার পাশের দোরগোড়ায় সাকিব ও ইমা"},
+  {"src": "assets/village-day/doorstep-memory.webp", "category": "village-day", "alt": "গ্রামের বাড়ির দোরগোড়ায় তোলা আরেকটি ছবি"},
 ];
