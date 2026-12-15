@@ -4,7 +4,7 @@ function localFilm(title, file, { poster = `assets/films/${file}.jpg`, posterPor
 
 const documentaries = [
   localFilm('কক্সবাজারে দুই পরিবার', 'cox-bazar-family-documentary'),
-  localFilm('ছোট ভাইদের সাথে পড়ন্ত একটুকু বিকেল', 'afternoon-with-brothers', { portrait: true, anchor: 'afternoon-with-brothers' }),
+  localFilm('ছোট ভাইদের সাথে পরন্ত এক টুকরো বিকেল', 'afternoon-with-brothers-v2', { poster: 'assets/films/afternoon-with-brothers.jpg', portrait: true, anchor: 'afternoon-with-brothers' }),
 ];
 const weddingFilms = [
   {
