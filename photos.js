@@ -813,4 +813,9 @@ window.albumPhotos = [
   {"src": "assets/afternoon/paddle-boat.webp", "category": "afternoon", "alt": "প্যাডেল নৌকায় দুই ভাইয়ের হাসি", "crop": "50% 42%"},
   {"src": "assets/afternoon/picnic.webp", "category": "afternoon", "alt": "মেলার পাশে একসঙ্গে বিকেলের খাবার", "crop": "50% 37%"},
   {"src": "assets/afternoon/night-selfie.webp", "category": "afternoon", "alt": "ফেরার পথে রাতের আলোয় সবাই মিলে সেলফি", "wide": true},
+  {"src": "assets/chandpur/boats-by-the-bank.webp", "alt": "মোহনার পাড়ে রঙিন নৌকার সামনে সাকিব ও ইমা", "wide": true, "feature": true, "category": "chandpur"},
+  {"src": "assets/chandpur/couple-by-river.webp", "alt": "চাঁদপুরে নদীর পাড়ে দুজনের সেলফি", "wide": true, "category": "chandpur"},
+  {"src": "assets/chandpur/monument-couple.webp", "alt": "রঙিন স্মৃতিস্তম্ভের সামনে সাকিব ও ইমা", "wide": true, "category": "chandpur"},
+  {"src": "assets/chandpur/monument-portrait.webp", "alt": "স্মৃতিস্তম্ভের সামনে ইমার পোর্ট্রেট", "category": "chandpur"},
+  {"src": "assets/chandpur/ilish-lunch.webp", "alt": "চাঁদপুরে ইলিশ আর ভাতের খাবার খাচ্ছেন ইমা", "category": "chandpur"},
 ];
