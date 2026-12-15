@@ -194,6 +194,15 @@ window.albumPhotos = [
     "alt": "কাবিনের সময় ইমা ও তাঁর পাশে আপনজনেরা",
     "crop": "51% 31%"
   },
+  {"src": "assets/holud/sakib-with-family.webp", "category": "holud", "alt": "গায়ে হলুদে পরিবারের সঙ্গে সাকিব", "wide": true, "feature": true},
+  {"src": "assets/holud/ema-festive.webp", "category": "holud", "alt": "রঙিন সাজসজ্জার সামনে ফুলের গয়নায় ইমা"},
+  {"src": "assets/holud/sakib-balloons.webp", "category": "holud", "alt": "রঙিন বেলুনের নিচে হলুদ সাজে সাকিব", "wide": true},
+  {"src": "assets/holud/ema-floral.webp", "category": "holud", "alt": "হলুদ গোলাপ আর সাদা ফুলের গয়নায় ইমা"},
+  {"src": "assets/holud/sakib-family-closeup.webp", "category": "holud", "alt": "হলুদের দিনে সাকিব ও পরিবারের কাছের একটি মুহূর্ত", "wide": true},
+  {"src": "assets/holud/ema-rose.webp", "category": "holud", "alt": "লাল-সবুজ শাড়ি আর হলুদ গোলাপের সাজে ইমা"},
+  {"src": "assets/holud/sakib-indoor.webp", "category": "holud", "alt": "নীল দেয়ালের সামনে হলুদের সাজে সাকিব", "wide": true},
+  {"src": "assets/holud/sakib-botanicals.webp", "category": "holud", "alt": "বেলুন আর সবুজ পাতার পাশে সাকিব", "wide": true},
+  {"src": "assets/holud/sakib-portrait.webp", "category": "holud", "alt": "গায়ে হলুদের আয়োজনের মাঝে সাকিবের পোর্ট্রেট", "wide": true},
   {
     "src": "assets/wedding-prep-prayer.webp",
     "category": "wedding-prep",

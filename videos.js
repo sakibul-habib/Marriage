@@ -1,5 +1,5 @@
-function localFilm(title, file, { poster = `assets/films/${file}.jpg`, posterPortrait = false } = {}) {
-  return { title, file, src: `assets/films/${file}.mp4`, poster, posterPortrait };
+function localFilm(title, file, { poster = `assets/films/${file}.jpg`, posterPortrait = false, portrait = false, anchor } = {}) {
+  return { title, file, src: `assets/films/${file}.mp4`, poster, posterPortrait, portrait, anchor };
 }
 
 const documentaries = [
@@ -12,6 +12,7 @@ const weddingFilms = [
     stream: 'assets/films/full-wedding-day/index.m3u8',
     anchor: 'full-wedding-day',
   },
+  localFilm('সাকিব ও ইমা · Wedding Reel', 'sakib-ema-wedding-reel', { portrait: true, anchor: 'wedding-reel' }),
   localFilm('আমাদের বিয়ের গল্প · সম্পূর্ণ ওভারভিউ', 'wedding-complete-overview', { poster: 'assets/wedding-stage-family.webp' }),
   localFilm('আংটি ও কাবিন', 'rings-and-promises'),
   localFilm('বরযাত্রা ও বিয়ে', 'the-wedding-day', { poster: 'assets/wedding-stage-couple.webp', posterPortrait: true }),
@@ -153,7 +154,7 @@ if (videoMode) {
   list.append(...albumVideos.map(videoCard));
   // Album mode is revealed by JavaScript, so scroll after its content exists.
   const target = window.location.hash.slice(1);
-  if (['documentaries', 'wedding-films', 'full-wedding-day'].includes(target)) {
+  if (['documentaries', 'wedding-films', 'full-wedding-day', 'wedding-reel'].includes(target)) {
     document.getElementById(target).scrollIntoView();
   }
 
