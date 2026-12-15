@@ -808,4 +808,9 @@ window.albumPhotos = [
   {"src": "assets/sylhet-study-tour/sada-pathor-boat.webp", "category": "sylhet", "alt": "সাদা পাথরের নৌকায় সাকিব"},
   {"src": "assets/sylhet-study-tour/sada-pathor-river.webp", "category": "sylhet", "alt": "সাদা পাথরের স্বচ্ছ জলে সাকিব"},
   {"src": "assets/sylhet-study-tour/sada-pathor-water.webp", "category": "sylhet", "alt": "পাহাড়ের সামনে সাদা পাথরের জলে সাকিব"},
+  {"src": "assets/afternoon/boat-group.webp", "category": "afternoon", "alt": "পানিতে রঙিন নৌকায় ছোট ভাইদের সঙ্গে সবাই", "feature": true, "wide": true, "crop": "50% 38%"},
+  {"src": "assets/afternoon/waterfront.webp", "category": "afternoon", "alt": "রঙিন নৌকার পাশে সাকিব ও ইমা", "wide": true},
+  {"src": "assets/afternoon/paddle-boat.webp", "category": "afternoon", "alt": "প্যাডেল নৌকায় দুই ভাইয়ের হাসি", "crop": "50% 42%"},
+  {"src": "assets/afternoon/picnic.webp", "category": "afternoon", "alt": "মেলার পাশে একসঙ্গে বিকেলের খাবার", "crop": "50% 37%"},
+  {"src": "assets/afternoon/night-selfie.webp", "category": "afternoon", "alt": "ফেরার পথে রাতের আলোয় সবাই মিলে সেলফি", "wide": true},
 ];

@@ -4,6 +4,7 @@ function localFilm(title, file, { poster = `assets/films/${file}.jpg`, posterPor
 
 const documentaries = [
   localFilm('কক্সবাজারে দুই পরিবার', 'cox-bazar-family-documentary'),
+  localFilm('ছোট ভাইদের সাথে পড়ন্ত একটুকু বিকেল', 'afternoon-with-brothers', { portrait: true, anchor: 'afternoon-with-brothers' }),
 ];
 const weddingFilms = [
   {
@@ -154,7 +155,7 @@ if (videoMode) {
   list.append(...albumVideos.map(videoCard));
   // Album mode is revealed by JavaScript, so scroll after its content exists.
   const target = window.location.hash.slice(1);
-  if (['documentaries', 'wedding-films', 'full-wedding-day', 'wedding-reel'].includes(target)) {
+  if (['documentaries', 'wedding-films', 'full-wedding-day', 'wedding-reel', 'afternoon-with-brothers'].includes(target)) {
     document.getElementById(target).scrollIntoView();
   }
 
